@@ -1,0 +1,6 @@
+[submodule "upstream/ai-perfume-recommender"]
+	path = upstream/ai-perfume-recommender
+	url = https://github.com/youssef0dev/ai-perfume-recommender.git
+[submodule "upstream/haze"]
+	path = upstream/haze
+	url = https://github.com/0xEmmo/haze.git
