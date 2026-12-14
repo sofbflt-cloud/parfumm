@@ -26,6 +26,9 @@ jobs:
       - name: Generate Android project files
         run: flutter create . --platforms=android --org com.sofbflt
 
+      - name: Remove generated placeholder test
+        run: rm -f test/widget_test.dart
+
       - name: Install packages
         run: flutter pub get
 
